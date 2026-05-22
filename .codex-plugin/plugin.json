@@ -1,0 +1,38 @@
+{
+  "name": "picturebook-story-illustrations",
+  "version": "2.3.0",
+  "description": "Turn books, biographies, notes, outlines, excerpts, and spoken ideas into picture-book story plans, manuscripts, storyboard tables, illustration prompts, delivery tables, and review notes.",
+  "author": {
+    "name": "Kelin Knowledge"
+  },
+  "homepage": "https://github.com/Kelin-wu/picturebook-story-illustrations",
+  "repository": "https://github.com/Kelin-wu/picturebook-story-illustrations.git",
+  "license": "Proprietary",
+  "keywords": [
+    "picturebook",
+    "story",
+    "illustration",
+    "storyboard",
+    "image-prompts",
+    "children-books",
+    "biography"
+  ],
+  "skills": "./",
+  "interface": {
+    "displayName": "绘本故事与插图制作",
+    "shortDescription": "把材料生成绘本故事、分镜和图片提示词",
+    "longDescription": "面向人物传记、历史故事、书籍改编、读书笔记和口述想法的绘本制作插件。它会先识别材料和当前阶段，再按流程生成故事定位、人物卡、故事卡、正文、分镜、图片提示词、Excel 交付结构和复盘修改建议。",
+    "developerName": "Kelin Knowledge",
+    "category": "Writing",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "请用绘本故事与插图制作技能处理这份材料。",
+      "把这段人物材料整理成绘本故事和分镜。",
+      "根据这份分镜生成逐张图片提示词。"
+    ],
+    "brandColor": "#9A6A3A"
+  }
+}

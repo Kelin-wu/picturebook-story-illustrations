@@ -1,0 +1,6 @@
+interface:
+  display_name: "绘本故事与插图制作"
+  short_description: "把材料生成绘本故事、分镜和图片提示词"
+  default_prompt: "Use $picturebook-story-illustrations to turn my source material into a picture-book story plan, manuscript, storyboard, and illustration prompts."
+policy:
+  allow_implicit_invocation: true
